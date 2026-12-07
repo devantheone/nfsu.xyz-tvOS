@@ -1,5 +1,7 @@
 # Underground TV
 
+**Das ist ein KI-Projekt. Ich habe Entwicklererfahrung und habe diese App mit Codex erstellt.**
+
 Ein tvOS-Prototyp, der [nfsu2.xyz](https://nfsu2.xyz) beim Start direkt im Vollbild lädt. Der Apple TV lädt und rendert die Website selbst. Das Projekt enthält Quellcode, keine Spieldateien und keinen signierten Build.
 
 ## Auf dem Apple TV starten
